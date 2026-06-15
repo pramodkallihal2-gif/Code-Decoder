@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Code Explainer</title>
+</head>
+
+<body>
+
+<h1>AI Code Explainer & Error Detector</h1>
+
+<form method="POST" enctype="multipart/form-data">
+
+    <label>Select Language</label>
+    <br>
+
+    <select name="language">
+        <option>Python</option>
+        <option>C</option>
+        <option>C++</option>
+        <option>Java</option>
+    </select>
+
+    <br><br>
+
+    <label>Upload File</label>
+    <br>
+
+    <input type="file" name="file">
+
+    <br><br>
+
+    <label>Or Paste Code</label>
+    <br>
+
+    <textarea name="code" rows="15" cols="80">{{ code }}</textarea>
+
+    <br><br>
+
+    <button type="submit">Analyze Code</button>
+
+</form>
+
+<hr>
+
+<h2>Status</h2>
+<p>{{ result }}</p>
+
+<h2>AI Explanation</h2>
+<pre>{{ explanation }}</pre>
+
+</body>
+</html>
